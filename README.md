@@ -16,8 +16,7 @@
 | 📊 评价指标 | 选用 **Dice 系数** 作为主要指标，更贴合分割任务特性 |
 | ⏹️ 早停机制 | 引入 **Early Stopping**，防止过拟合并减少无效训练时间 |
 
-📦 **数据集**：截取自 *Inria Aerial Image Labeling* 数据集  
-📄 详见课程报告摘要
+📦 **数据集**：截取自 *Inria Aerial Image Labeling* 数据集，下载链接见课程报告摘要
 
 ---
 
